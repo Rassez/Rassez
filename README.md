@@ -1,5 +1,5 @@
-# ⚡About Me
-Proxmox ❤️<br>
+# ⚡ Hi, I'm Rassez!
+Information and Communication Technology engineering student with hands-on experience in frontend development and server infrastructure.
 
 **Frontend Magic:** Modern, responsive, and highly interactive web applications using **React** and **JavaScript**.<br>
 **Servers & Infrastructure:** Configuring and managing Linux and Windows servers, whether they are VPS instances or home labs. Passionate about Proxmox<br>
