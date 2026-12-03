@@ -1,4 +1,4 @@
-# ⚡ Hi, I'm Rassez!
+# ⚡ Hi, I'm Rasmus!
 Information and Communication Technology engineering student with hands-on experience in frontend development and server infrastructure.
 
 **Frontend Magic:** Modern, responsive, and highly interactive web applications using **React** and **JavaScript**.<br>
